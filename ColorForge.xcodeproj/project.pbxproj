@@ -1,0 +1,513 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0182C79C2C29000100C0FFEE /* ColorForgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7902C29000100C0FFEE /* ColorForgeApp.swift */; };
+		0182C79D2C29000100C0FFEE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7912C29000100C0FFEE /* ContentView.swift */; };
+		0182C79E2C29000100C0FFEE /* AdjustmentSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7922C29000100C0FFEE /* AdjustmentSettings.swift */; };
+		0182C79F2C29000100C0FFEE /* EditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7932C29000100C0FFEE /* EditorViewModel.swift */; };
+		0182C7A02C29000100C0FFEE /* ImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7942C29000100C0FFEE /* ImageProcessor.swift */; };
+		0182C7A22C29000100C0FFEE /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7A12C29000100C0FFEE /* AppLanguage.swift */; };
+		0182C7A42C29000100C0FFEE /* PresetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7A32C29000100C0FFEE /* PresetStore.swift */; };
+		0182C7A72C29000100C0FFEE /* LUTStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7A62C29000100C0FFEE /* LUTStore.swift */; };
+		0182C7BA2C29000100C0FFEE /* SharedURLHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7BB2C29000100C0FFEE /* SharedURLHandler.swift */; };
+		0182C7B42C29000100C0FFEE /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182C7B12C29000100C0FFEE /* ShareViewController.swift */; };
+		0182C7B52C29000100C0FFEE /* ColorForgeShareExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 0182C7B02C29000100C0FFEE /* ColorForgeShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0182C7B82C29000100C0FFEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0182C7782C29000100C0FFEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0182C7AF2C29000100C0FFEE;
+			remoteInfo = ColorForgeShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0182C7B62C29000100C0FFEE /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0182C7B52C29000100C0FFEE /* ColorForgeShareExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0182C7802C29000100C0FFEE /* ColorForge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColorForge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0182C7902C29000100C0FFEE /* ColorForgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorForgeApp.swift; sourceTree = "<group>"; };
+		0182C7912C29000100C0FFEE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0182C7922C29000100C0FFEE /* AdjustmentSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdjustmentSettings.swift; sourceTree = "<group>"; };
+		0182C7932C29000100C0FFEE /* EditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
+		0182C7942C29000100C0FFEE /* ImageProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageProcessor.swift; sourceTree = "<group>"; };
+		0182C7A12C29000100C0FFEE /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
+		0182C7A32C29000100C0FFEE /* PresetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetStore.swift; sourceTree = "<group>"; };
+		0182C7A52C29000100C0FFEE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0182C7A62C29000100C0FFEE /* LUTStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LUTStore.swift; sourceTree = "<group>"; };
+		0182C7BB2C29000100C0FFEE /* SharedURLHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedURLHandler.swift; sourceTree = "<group>"; };
+		0182C7B02C29000100C0FFEE /* ColorForgeShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ColorForgeShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0182C7B12C29000100C0FFEE /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		0182C7B22C29000100C0FFEE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0182C77D2C29000100C0FFEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0182C7AD2C29000100C0FFEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0182C7772C29000100C0FFEE = {
+			isa = PBXGroup;
+			children = (
+				0182C7892C29000100C0FFEE /* ColorForge */,
+				0182C7B32C29000100C0FFEE /* ColorForgeShareExtension */,
+				0182C7812C29000100C0FFEE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0182C7812C29000100C0FFEE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0182C7802C29000100C0FFEE /* ColorForge.app */,
+				0182C7B02C29000100C0FFEE /* ColorForgeShareExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0182C7892C29000100C0FFEE /* ColorForge */ = {
+			isa = PBXGroup;
+			children = (
+				0182C7902C29000100C0FFEE /* ColorForgeApp.swift */,
+				0182C7912C29000100C0FFEE /* ContentView.swift */,
+				0182C7922C29000100C0FFEE /* AdjustmentSettings.swift */,
+				0182C7A12C29000100C0FFEE /* AppLanguage.swift */,
+				0182C7A32C29000100C0FFEE /* PresetStore.swift */,
+				0182C7932C29000100C0FFEE /* EditorViewModel.swift */,
+				0182C7BB2C29000100C0FFEE /* SharedURLHandler.swift */,
+				0182C7942C29000100C0FFEE /* ImageProcessor.swift */,
+				0182C7A62C29000100C0FFEE /* LUTStore.swift */,
+				0182C7A52C29000100C0FFEE /* Info.plist */,
+			);
+			path = ColorForge;
+			sourceTree = "<group>";
+		};
+		0182C7B32C29000100C0FFEE /* ColorForgeShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				0182C7B12C29000100C0FFEE /* ShareViewController.swift */,
+				0182C7B22C29000100C0FFEE /* Info.plist */,
+			);
+			path = ColorForgeShareExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0182C77F2C29000100C0FFEE /* ColorForge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0182C7872C29000100C0FFEE /* Build configuration list for PBXNativeTarget "ColorForge" */;
+			buildPhases = (
+				0182C77C2C29000100C0FFEE /* Sources */,
+				0182C77D2C29000100C0FFEE /* Frameworks */,
+				0182C77E2C29000100C0FFEE /* Resources */,
+				0182C7B62C29000100C0FFEE /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0182C7B92C29000100C0FFEE /* PBXTargetDependency */,
+			);
+			name = ColorForge;
+			productName = ColorForge;
+			productReference = 0182C7802C29000100C0FFEE /* ColorForge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0182C7AF2C29000100C0FFEE /* ColorForgeShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0182C7BE2C29000100C0FFEE /* Build configuration list for PBXNativeTarget "ColorForgeShareExtension" */;
+			buildPhases = (
+				0182C7AC2C29000100C0FFEE /* Sources */,
+				0182C7AD2C29000100C0FFEE /* Frameworks */,
+				0182C7AE2C29000100C0FFEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ColorForgeShareExtension;
+			productName = ColorForgeShareExtension;
+			productReference = 0182C7B02C29000100C0FFEE /* ColorForgeShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0182C7782C29000100C0FFEE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0182C77F2C29000100C0FFEE = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					0182C7AF2C29000100C0FFEE = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 0182C77B2C29000100C0FFEE /* Build configuration list for PBXProject "ColorForge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0182C7772C29000100C0FFEE;
+			productRefGroup = 0182C7812C29000100C0FFEE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0182C77F2C29000100C0FFEE /* ColorForge */,
+				0182C7AF2C29000100C0FFEE /* ColorForgeShareExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0182C77E2C29000100C0FFEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0182C7AE2C29000100C0FFEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0182C77C2C29000100C0FFEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0182C79C2C29000100C0FFEE /* ColorForgeApp.swift in Sources */,
+				0182C79D2C29000100C0FFEE /* ContentView.swift in Sources */,
+				0182C79E2C29000100C0FFEE /* AdjustmentSettings.swift in Sources */,
+				0182C7A22C29000100C0FFEE /* AppLanguage.swift in Sources */,
+				0182C7A42C29000100C0FFEE /* PresetStore.swift in Sources */,
+				0182C7A72C29000100C0FFEE /* LUTStore.swift in Sources */,
+				0182C79F2C29000100C0FFEE /* EditorViewModel.swift in Sources */,
+				0182C7BA2C29000100C0FFEE /* SharedURLHandler.swift in Sources */,
+				0182C7A02C29000100C0FFEE /* ImageProcessor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0182C7AC2C29000100C0FFEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0182C7B42C29000100C0FFEE /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0182C7B92C29000100C0FFEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0182C7AF2C29000100C0FFEE /* ColorForgeShareExtension */;
+			targetProxy = 0182C7B82C29000100C0FFEE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0182C7852C29000100C0FFEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0182C7862C29000100C0FFEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0182C7882C29000100C0FFEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = J779KWZ77G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ColorForge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomoya397.ColorForge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0182C78A2C29000100C0FFEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = J779KWZ77G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ColorForge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomoya397.ColorForge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0182C7BC2C29000100C0FFEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = J779KWZ77G;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ColorForgeShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_PACKAGE_TYPE = "XPC!";
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomoya397.ColorForge.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = appex;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0182C7BD2C29000100C0FFEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = J779KWZ77G;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ColorForgeShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_PACKAGE_TYPE = "XPC!";
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomoya397.ColorForge.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = appex;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0182C77B2C29000100C0FFEE /* Build configuration list for PBXProject "ColorForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0182C7852C29000100C0FFEE /* Debug */,
+				0182C7862C29000100C0FFEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0182C7872C29000100C0FFEE /* Build configuration list for PBXNativeTarget "ColorForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0182C7882C29000100C0FFEE /* Debug */,
+				0182C78A2C29000100C0FFEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0182C7BE2C29000100C0FFEE /* Build configuration list for PBXNativeTarget "ColorForgeShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0182C7BC2C29000100C0FFEE /* Debug */,
+				0182C7BD2C29000100C0FFEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0182C7782C29000100C0FFEE /* Project object */;
+}
